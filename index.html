@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الجوكر لشحن الألعاب - Eljoker Store</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء خط أسطوري للألعاب من جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Eljoker Store 🃏</div>
+        <p class="subtitle">متجرك الأول لشحن ألعابك المفضلة بالـ ID بسرعة وأمان</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- قسم طرق الدفع السريعة لتسهيل الشراء -->
+        <section class="payment-methods">
+            <h3>💳 طرق الدفع المتاحة</h3>
+            <p>فودافون كاش (أو أي محفظة إلكترونية) | إنستا باي InstaPay</p>
+        </section>
+
+        <!-- قسم الألعاب بمظهر الكروت الجديد -->
+        <h2 class="section-title">اختر لعبتك المفضلة 🎮</h2>
+        <section class="games-grid">
+            
+            <!-- كارت فري فاير (باقات متنوعة) -->
+            <div class="game-card ff-card" onclick="selectGame('Free Fire 💎', [
+                '100 جوهرة - 55 ج.م',
+                '210 جوهرة - 110 ج.م',
+                '310 جوهرة - 160 ج.م',
+                '530 جوهرة - 270 ج.م',
+                '1080 جوهرة - 530 ج.م',
+                '2200 جوهرة - 1050 ج.م'
+            ])">
+                <div class="badge">شحن فوري</div>
+                <h3>Free Fire 💎</h3>
+                <p>شحن جواهر آمن وموثوق بالـ ID</p>
+            </div>
+
+            <!-- كارت ببجي موبايل (باقات متنوعة) -->
+            <div class="game-card pubg-card" onclick="selectGame('PUBG Mobile 👑', [
+                '60 شدة - 65 ج.م',
+                '120 شدة - 130 ج.م',
+                '325 شدة - 310 ج.م',
+                '660 شدة - 600 ج.م',
+                '1800 شدة - 1500 ج.م',
+                '3850 شدة - 3000 ج.م'
+            ])">
+                <div class="badge">شحن فوري</div>
+                <h3>PUBG Mobile 👑</h3>
+                <p>اشحن شدات UC وفجر حسابك الآن</p>
+            </div>
+        </section>
+
+        <!-- قسم نموذج الطلب الرائع (يظهر بلمسة تفاعلية) -->
+        <section id="order-section" class="order-form hidden">
+            <h2 id="selected-game-title">تفاصيل طلب الشحن</h2>
+            
+            <div class="input-group">
+                <label for="player-id">مُعرف اللاعب الخاص بك (Player ID):</label>
+                <input type="text" id="player-id" placeholder="اكتب الـ ID الخاص بك هنا..." required>
+            </div>
+
+            <div class="input-group">
+                <label for="package-select">اختر الكمية والسعر بالجنيه المصري:</label>
+                <select id="package-select">
+                    <!-- يتم بناؤها تلقائياً عند الضغط على الكارت -->
+                </select>
+            </div>
+
+            <button class="btn-send" onclick="sendToWhatsApp()">تأكيد الطلب والشحن عبر واتساب 💬</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لـ Eljoker Store © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
